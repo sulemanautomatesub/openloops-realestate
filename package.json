@@ -1,0 +1,90 @@
+{
+  "name": "@sulemanautomates/openloops-realestate",
+  "version": "0.1.0",
+  "description": "A small, focused lead-qualification concierge for real-estate brokerages, built on the openloops agent harness.",
+  "keywords": [
+    "ai-agent",
+    "openloops",
+    "real-estate",
+    "realty",
+    "lead-qualification",
+    "agent-tools",
+    "guardrails",
+    "typescript",
+    "agent-harness"
+  ],
+  "license": "MIT",
+  "author": "Suleman Shahzad (https://github.com/sulemanautomatesub)",
+  "homepage": "https://github.com/sulemanautomatesub/openloops-realestate#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sulemanautomatesub/openloops-realestate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sulemanautomatesub/openloops-realestate/issues"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./tools": {
+      "types": "./dist/tools.d.ts",
+      "import": "./dist/tools.mjs",
+      "require": "./dist/tools.cjs"
+    },
+    "./guardrails": {
+      "types": "./dist/guardrails.d.ts",
+      "import": "./dist/guardrails.mjs",
+      "require": "./dist/guardrails.cjs"
+    },
+    "./skills": {
+      "types": "./dist/skills.d.ts",
+      "import": "./dist/skills.mjs",
+      "require": "./dist/skills.cjs"
+    },
+    "./agent": {
+      "types": "./dist/agent.d.ts",
+      "import": "./dist/agent.mjs",
+      "require": "./dist/agent.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "snapshot": "npm pack --dry-run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "openloops": "^0.27.0"
+  },
+  "peerDependencies": {
+    "nanosaas": "^0.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "nanosaas": "^0.15.0",
+    "tsup": "^9.0.0",
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.4"
+  },
+  "packageManager": "npm@11",
+  "allowScripts": {
+    "esbuild": true,
+    "protobufjs": true
+  }
+}
