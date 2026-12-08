@@ -1,5 +1,10 @@
 # @sulemanautomates/openloops-realestate
 
+[![npm version](https://img.shields.io/npm/v/@sulemanautomates/openloops-realestate)](https://www.npmjs.com/package/@sulemanautomates/openloops-realestate)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/sulemanautomatesub/openloops-realestate/actions/workflows/ci.yml/badge.svg)](https://github.com/sulemanautomatesub/openloops-realestate/actions/workflows/ci.yml)
+[![Publish (provenance)](https://github.com/sulemanautomatesub/openloops-realestate/actions/workflows/publish.yml/badge.svg)](https://github.com/sulemanautomatesub/openloops-realestate/actions/workflows/publish.yml)
+
 A small, well-made **lead-qualification concierge for real-estate brokerages**, built on the [openloops](https://github.com/jbarcosdev/openloops) agent harness.
 
 `openloops` is the chassis: persistence, tool validation, guardrails, MCP trust and the AGI loop. This package is a body for it — the tools, guards and skill a brokerage concierge agent actually needs, with the domain logic deliberately kept **pure, offline and unit-tested** so it runs without MongoDB, a model or an API key.
